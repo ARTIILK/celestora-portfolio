@@ -483,7 +483,7 @@ export default function App() {
             <div className="flex items-center space-x-2 text-[10px] uppercase tracking-widest text-brand-muted">
               <span>Made With</span>
               <Heart className="w-3 h-3 text-rose-500 fill-rose-500 animate-pulse" />
-              <span>By Choice_xd</span>
+              <span>By Aurtx</span>
             </div>
             <div className="text-[10px] uppercase tracking-widest text-brand-muted opacity-40">
               CELESTORA © 2026 • All Rights Reserved
